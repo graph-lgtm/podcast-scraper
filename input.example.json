@@ -1,0 +1,11 @@
+{
+  "podcasts": [
+    "https://podcasts.apple.com/us/podcast/lex-fridman-podcast/id1434243584"
+  ],
+  "searchQueries": [
+    "web scraping"
+  ],
+  "maxPodcastsPerQuery": 3,
+  "maxEpisodesPerPodcast": 20,
+  "maxResults": 100
+}
